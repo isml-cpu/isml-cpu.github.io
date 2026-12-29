@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ホームページ制作サービスShoeの起業への想いと会社概要です。">
+  <title>会社紹介 | Shoe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .page-head { background: #07152e; color: #fff; padding: 90px 9%; }
+    .page-head h1 { margin: 0; font-size: clamp(30px, 4.5vw, 50px); line-height: 1.5; }
+    .message { max-width: 760px; margin: auto; padding: 90px 24px; }
+    .message h2, .profile h2 { font-size: 26px; margin: 0 0 28px; }
+    .message p { line-height: 2.2; margin: 0 0 1.6em; }
+    .profile { background: #f3f6f9; padding: 80px 24px; }
+    .profile > div { max-width: 760px; margin: auto; }
+    .profile dl { display: grid; grid-template-columns: 8em 1fr; margin: 0; border-top: 1px solid #d5dde6; }
+    .profile dt, .profile dd { margin: 0; padding: 18px 0; border-bottom: 1px solid #d5dde6; }
+    .profile dt { font-weight: 700; }
+    .cta-section .button { border-radius: 999px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/shoe-logo.webp" alt=""><span>Shoe</span></a>
+    <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="メインナビゲーション">
+      <a href="index.html#about">Shoeについて</a>
+      <a href="index.html#service">サービス</a>
+      <a href="index.html#flow">制作の流れ</a>
+      <a href="index.html#price">料金プラン</a>
+      <a href="company.html" aria-current="page">会社紹介</a>
+      <a class="nav-contact" href="index.html#contact">お問い合わせ <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>ホームページを持つ手間を、<br>もっと小さく。</h1>
+    </section>
+
+    <section class="message">
+      <h2>起業への想い</h2>
+      <p>ITの勉強をしながらAIを学び、ホームページやサイトを手軽に作れるのに、いまだに普及していないことを考えました。ネットに公開するまでが手間なのではと思い、そこを手助けしようと起業しました。</p>
+      <p>今は、高額で受注している方々も、AIを使用せずにはいられない時代です。それなら最初からAIをベースにした低額のサービスを作り、人の手で初めから作る時間を短縮したい。そして、生まれた時間を活用した、よりクリエイティブなサイト作りをしたいと考えています。</p>
+      <p>はじめは本当に低額で、それこそ顧客の皆様が要望するような形で運営していきたいと考えています。</p>
+    </section>
+
+    <section class="profile">
+      <div>
+        <h2>概要</h2>
+        <dl>
+          <dt>サービス名</dt><dd>Shoe</dd>
+          <dt>発起人</dt><dd>山村 昇永</dd>
+          <dt>出身</dt><dd>長崎</dd>
+          <dt>経歴</dt><dd>2007年生まれ、現在大学1年</dd>
+          <dt>起業日</dt><dd>2027年1月1日</dd>
+          <dt>事業内容</dt><dd>ホームページ制作</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>ぜひ一度、お問い合わせください。</h2>
+      <p>ホームページ制作を頼みたいお客様を、お待ちしています。</p>
+      <a class="button button-light" href="index.html#contact">お問い合わせはこちら</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html"><img src="assets/shoe-logo.webp" alt=""><span>Shoe</span></a>
+    <p>AI × HUMAN QUALITY</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> Shoe. All Rights Reserved.</span><a href="#">BACK TO TOP ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
